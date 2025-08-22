@@ -1,11 +1,11 @@
 :root {
-	--bg: #0b0f14;
+	--bg: #0e1410; /* koyu yeşilimsi arka plan */
 	--panel: rgba(255, 255, 255, 0.06);
 	--panel-strong: rgba(255, 255, 255, 0.12);
-	--text: #e6f0ff;
-	--muted: #9fb3c8;
-	--brand: #59d8a1;
-	--brand-2: #58a6ff;
+	--text: #e8f5e9; /* açık yeşilimsi beyaz */
+	--muted: #a5c9a1; /* yumuşak yeşil-gri */
+	--brand: #4caf50; /* ana yeşil */
+	--brand-2: #81c784; /* açık yeşil ton */
 	--shadow: 0 10px 30px rgba(0, 0, 0, .35);
 	--radius: 22px;
 	--blur: 12px;
@@ -13,15 +13,16 @@
 
 /* Light theme vars */
 .light {
-	--bg: #f6fbff;
-	--panel: rgba(255, 255, 255, .8);
-	--panel-strong: rgba(0, 0, 0, .06);
-	--text: #0b1625;
-	--muted: #2e3a4a;
-	--brand: #0db37c;
-	--brand-2: #2563eb;
+	--bg: #f5fff6; /* açık yeşilimsi beyaz */
+	--panel: rgba(255, 255, 255, .9);
+	--panel-strong: rgba(0, 0, 0, .08);
+	--text: #1b3120; /* koyu yeşil */
+	--muted: #49624d; /* doğal yeşil-gri */
+	--brand: #2e7d32; /* koyu doğa yeşili */
+	--brand-2: #66bb6a; /* taze yeşil */
 	--shadow: 0 10px 30px rgba(0, 0, 0, .1);
 }
+
 
 * {
 	box-sizing: border-box
@@ -481,7 +482,7 @@ textarea {
 .section-lead {
 	color: var(--muted);
 	margin: 6px auto 18px;
-	max-width: 660px
+	max-width: 860px
 }
 
 /* ====== Responsive ====== */
