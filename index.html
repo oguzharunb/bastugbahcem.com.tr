@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Baştuğ Bahçem — Doğayı Bahçene Taşı</title>
+	<meta name="description" content="Doğa ve manzara odaklı modern, hızlı ve şık bir tek sayfa websitesi." />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Inter:wght@300;400;600;800&display=swap"
+		rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<!-- NAVBAR -->
+	<nav class="nav" aria-label="Birincil">
+		<div class="nav-inner">
+			<a href="#home" class="brand" aria-label="Baştuğ Bahçem Ana Sayfa">
+				<div class="logo" aria-hidden="true">BB</div>
+				<span>Baştuğ Bahçem</span>
+			</a>
+			<div class="menu" role="menubar">
+				<a role="menuitem" href="#destinations">Servislerimiz</a>
+				<a role="menuitem" href="#gallery">Galeri</a>
+				<a role="menuitem" href="#about">Hakkımızda</a>
+				<a role="menuitem" href="#contact">İletişim</a>
+			</div>
+			<div class="actions">
+				<button id="themeToggle" class="btn" aria-pressed="false" aria-label="Tema Değiştir">🌗</button>
+				<button id="menuToggle" class="hamburger" aria-label="Menüyü Aç/Kapat">
+					<span></span><span></span><span></span>
+				</button>
+				<!--<a href="#contact" class="btn primary">Tura Katıl</a>-->
+			</div>
+		</div>
+	</nav>
+
+	<!-- HERO -->
+	<header class="hero" id="home">
+		<div class="hero-inner wrap">
+			<span class="kicker">Doğayı keşfet</span>
+			<h1 class="display">Dağların Sessizliği, Denizlerin Sonsuzluğu</h1>
+			<p class="lead">Baştuğ Bahçem, nefes kesen manzaraları keşfe çıkmanız için ilham verir. Eşsiz rotalar,
+				sürdürülebilir seyahat ipuçları ve fotoğraf rehberleri tek bir yerde.</p>
+			<div class="cta-row">
+				<a href="#destinations" class="btn primary">Popüler Rotalar</a>
+				<a href="#gallery" class="btn">Manzara Galerisi</a>
+			</div>
+			<div class="scroll-indicator">Aşağı kaydır ⬇️</div>
+		</div>
+	</header>
+
+	<!-- DESTINATIONS / FEATURES -->
+	<section id="destinations" aria-labelledby="destinations-title">
+		<div class="wrap">
+			<h2 class="section-title" id="destinations-title">Popüler Rotalar</h2>
+			<p class="section-lead">Her seviyeye uygun rotalar. Güneşin doğuşunu yakala, yıldızların altında kamp kur,
+				doğanın ritmini hisset.</p>
+
+			<div class="grid cols-3" id="cards">
+				<!-- Card 1 -->
+				<article class="card" tabindex="0">
+					<div class="img">
+						<img loading="lazy"
+							src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600&auto=format&fit=crop"
+							alt="Sisli dağ manzarası" />
+					</div>
+					<div class="content">
+						<span class="tag"><span class="dot"></span> Zirve Rotası</span>
+						<h3>Alpine Yüksek Geçit</h3>
+						<p>Orta-ileri seviye. 14 km, 1200m irtifa kazanımı, kamp alanı mevcut.</p>
+					</div>
+				</article>
+				<!-- Card 2 -->
+				<article class="card" tabindex="0">
+					<div class="img">
+						<img loading="lazy"
+							src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop"
+							alt="Kıyıda sakin bir sahil" />
+					</div>
+					<div class="content">
+						<span class="tag"><span class="dot"></span> Kıyı Yolu</span>
+						<h3>Azure Sahil Parkuru</h3>
+						<p>Başlangıç seviyesi. 6 km, deniz kıyısı boyunca yürüyüş ve gün batımı noktaları.</p>
+					</div>
+				</article>
+				<!-- Card 3 -->
+				<article class="card" tabindex="0">
+					<div class="img">
+						<img loading="lazy"
+							src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&w=1600&auto=format&fit=crop"
+							alt="Orman içerisinde bir şelale" />
+					</div>
+					<div class="content">
+						<span class="tag"><span class="dot"></span> Orman Kaşifi</span>
+						<h3>Emerald Şelale Turu</h3>
+						<p>Aile dostu. 4 km, piknik alanı ve seyir terası ile keyifli bir rota.</p>
+					</div>
+				</article>
+			</div>
+		</div>
+	</section>
+
+	<!-- ABOUT / SPLIT -->
+	<section id="about" aria-labelledby="about-title">
+		<div class="wrap split">
+			<div class="panel">
+				<h2 class="section-title" id="about-title">Sürdürülebilir Seyahat</h2>
+				<p class="muted">Doğaya saygılı bir topluluğuz. Güzergâhlarda <strong>iz bırakmama</strong> prensibini
+					benimsiyoruz; yerel ekosistemleri korumak için pratik ipuçları paylaşıyoruz.</p>
+				<ul>
+					<li>Atıksız kamp rehberi</li>
+					<li>Yerel flora & fauna rehberleri</li>
+					<li>Gönüllü temizlik etkinlikleri</li>
+				</ul>
+				<a href="#contact" class="btn" style="margin-top:8px">Bize katıl</a>
+			</div>
+			<div class="panel">
+				<h3 style="margin:0 0 12px">Ekipman Önerileri</h3>
+				<p class="muted">Uzun yürüyüşler için hafif ve çok amaçlı ekipman kullanın. Katlanabilir şişe, katmanlı
+					giyim, ultralight çadır iyi başlangıçtır.</p>
+				<div class="grid cols-3">
+					<div class="card revealed">
+						<div class="content">
+							<span class="tag"><span class="dot"></span> Çadır</span>
+							<h3>Ultralight 2P</h3>
+							<p>1.2kg, dört mevsim. Hızlı kurulum.</p>
+						</div>
+					</div>
+					<div class="card revealed">
+						<div class="content">
+							<span class="tag"><span class="dot"></span> Ayakkabı</span>
+							<h3>Trail Grip</h3>
+							<p>Islak zeminde yüksek tutuş, nefes alabilir.</p>
+						</div>
+					</div>
+					<div class="card revealed">
+						<div class="content">
+							<span class="tag"><span class="dot"></span> Aydınlatma</span>
+							<h3>Headlamp Pro</h3>
+							<p>400lm, USB-C, gece modu.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- GALLERY / MASONRY -->
+	<section id="gallery" aria-labelledby="gallery-title">
+		<div class="wrap">
+			<h2 class="section-title" id="gallery-title">Manzara Galerisi</h2>
+			<p class="section-lead">Topluluğumuzun çektiği fotoğraflardan bir seçki. Daha fazlası için #bastugbahcem
+				etiketiyle paylaş.</p>
+			<div class="masonry" id="galleryGrid">
+
+				<figure>
+					<img loading="lazy"
+						src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1400&auto=format&fit=crop"
+						alt="Göl kenarı gün doğumu" />
+				</figure>
+				<figure>
+					<img loading="lazy"
+						src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1400&auto=format&fit=crop"
+						alt="Yamaç paraşütüyle dağlar" />
+				</figure>
+				<figure>
+					<img loading="lazy"
+						src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?q=80&w=1400&auto=format&fit=crop"
+						alt="Çöl gün batımı" />
+				</figure>
+			</div>
+		</div>
+	</section>
+
+	<!-- TESTIMONIALS / SLIDER -->
+	<section aria-labelledby="testimonials-title">
+		<div class="wrap">
+			<h2 class="section-title" id="testimonials-title">Gezginlerden Yorumlar</h2>
+			<div class="slider" id="slider" aria-roledescription="carousel">
+				<div class="slides">
+					<div class="slide">
+						<p class="quote">Baştuğ Bahçem rotaları sayesinde ilk kez 3000m üstüne çıktım. Manzara tarif
+							edilemezdi.”</p>
+						<p class="author">— Ece, Trekking Tutkunu</p>
+					</div>
+					<div class="slide">
+						<p class="quote">“Fotoğraf tüyoları gerçekten işime yaradı. Gün batımı kadrajlarım artık
+							bambaşka.”</p>
+						<p class="author">— Kerem, Hobi Fotoğrafçısı</p>
+					</div>
+					<div class="slide">
+						<p class="quote">“Sürdürülebilirlik odakları harika. Doğayı koruyarak gezmenin yollarını
+							öğreniyorsun.”</p>
+						<p class="author">— Zeynep, Kampçı</p>
+					</div>
+				</div>
+				<div class="dots" aria-label="Slayt kontrolü">
+					<button class="dotbtn" aria-label="1. slayt"></button>
+					<button class="dotbtn" aria-label="2. slayt"></button>
+					<button class="dotbtn" aria-label="3. slayt"></button>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- CONTACT -->
+	<section id="contact" aria-labelledby="contact-title">
+		<div class="wrap">
+			<h2 class="section-title" id="contact-title">İletişime Geç</h2>
+			<p class="section-lead">Etkinliklere katılmak veya soruların için formu doldur. 24 saat içinde dönüş
+				yapıyoruz.</p>
+
+			<div class="panel">
+				<form id="contactForm" novalidate>
+					<div class="row">
+						<label>
+							<span>Ad Soyad</span>
+							<input type="text" name="name" placeholder="Adın" required aria-required="true" />
+						</label>
+						<label>
+							<span>E-posta</span>
+							<input type="email" name="email" placeholder="ornek@mail.com" required
+								aria-required="true" />
+						</label>
+					</div>
+					<label style="display:block; margin-top:12px">
+						<span>Mesaj</span>
+						<textarea name="message" placeholder="Merhaba..." required aria-required="true"></textarea>
+					</label>
+					<div style="display:flex; gap:10px; align-items:center; margin-top:12px">
+						<button type="submit" class="btn primary">Gönder</button>
+						<span class="muted" id="formMsg" role="status" aria-live="polite"></span>
+					</div>
+				</form>
+			</div>
+		</div>
+	</section>
+
+	<footer>
+		<div class="wrap foot">
+			<p>© <span id="year"></span> Baştuğ Bahçem. Tüm hakları saklıdır.</p>
+			<div class="pill">Doğa • Keşif • Fotoğraf</div>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+
+</html>
